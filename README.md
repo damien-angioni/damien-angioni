@@ -1,39 +1,30 @@
-# Angioni Damien (aka Frestfeld)
+# Hi, I'm Damien Angioni 👋
 
-Hello there 👋</br>
-My names is _Damien_ but you may call me _Frestfeld_ or _Frest_. 🔥</br>
-I am a French **software developper** and on this Github profile there is several jobs made in programmation school (*La Plateforme*, Marseille).</br>
-Here you can found some of my own work too!
+**Software Developer (C / C++ / Java) & Embedded Systems Enthusiast**
 
+I am a French developer based in Marseille with a dual background in **Electronics & Embedded Systems** (BTS Systèmes Numériques) and **Computer Science** (La Plateforme, Master's level coursework). 
 
-## I am learning currently:
+I enjoy bridging the gap between hardware constraints and clean software architecture—whether it's programming low-level C for microcontrollers or building robust desktop and backend applications in Java.
 
-I am following the IT bachelor's course at La Plateforme school in Marseille. I'm on a second year.</br>
-Languages I am learning are:</br>
--C; C++; C#</br>
--Java; Springboot | Gradle; Maven</br>
--Python.</br>
--Web basics: (Html, Css, PHP, JS)
+---
 
-## I am working on:
+### 🛠️ Technical Stack
 
-I am actually more working on the school jobs than my own. I am searching a work-study contract, needed to fulfill the graduation.</br>
-🙏If you have any clues, please tell me!🙏
+* **Languages:** C, C++, Java, Python, C#, SQL, Bash
+* **Frameworks & Tools:** Spring Boot, Maven, Gradle, Git, Linux
+* **Embedded & Hardware:** PIC Microcontrollers, PCB Design (Proteus), Applied Electronics, IoT / Wi-Fi Systems
 
-## Contact me at:
+---
 
-You may contact me on those networks:</br>
-<a href="mailto:angioniad@gmail.com?" target="blank"> Mail </a>📭📧</br>
-<a href="https://www.linkedin.com/in/damien-angioni-9b7559270/" target="blank"> Linkedin </a>🇱🇳</br>
-<a href="https://discord.gg/2wSkvxquyD" target="blank"> Discord </a>🗨️🎮</br>
-My Discord tag is *frestfeld*.</br>
+### 🚀 Highlighted Background
 
-You can follow me on those social networks:</br>
-<a href="https://www.youtube.com/channel/UCVnPrJfa2hRYq4_LAP38x9A" target="blank"> YouTube </a>📽️</br>
-<a href="https://www.twitch.tv/frestfeld" target="blank"> Twitch </a>🎥
+* **Autonomous Weather & Counting Station (Embedded C / PIC):** Designed a custom PCB using Proteus with a PIC microcontroller and integrated Wi-Fi communication to replace costly prototyping boards, programmed in low-level C.
+* **Application & Backend Development:** Built multiple software architectures using Java (Spring Boot, Maven/Gradle), C++, and Python.
 
-## Who I am:
+---
 
-That's a little secret. 😉
+### 📫 Contact & Links
 
-
+* **LinkedIn:** [Damien Angioni](https://linkedin.com)
+* **Email:** angioniad@gmail.com
+* **Location:** Marseille / Aix-en-Provence / Toulon (France) — Open to opportunities
